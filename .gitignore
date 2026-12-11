@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+_smoke.py
+push_to_github.bat
+.streamlit/
